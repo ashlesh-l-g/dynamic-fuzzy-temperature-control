@@ -1,6 +1,6 @@
 # Fuzzy Logic-Based Temperature Regulation System  
 
-## 📌 Project Description  
+##  Project Description  
 This project simulates an intelligent air conditioning system using **fuzzy logic**. Given inputs such as:  
 ✅ **Current Room Temperature**  
 ✅ **Humidity**  
